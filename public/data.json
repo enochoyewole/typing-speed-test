@@ -1,0 +1,14 @@
+{
+  "easy": [
+    { "id": "easy-1", "text": "The sun rose over the quiet town. Birds sang in the trees as people woke up and started their day. Children laughed and played in the streets while adults went about their morning routines." },
+    { "id": "easy-2", "text": "A dog ran across the green park. It jumped over a small fence and landed softly on the other side. Its owner called out and the dog came running back with its tail wagging happily." }
+  ],
+  "medium": [
+    { "id": "medium-1", "text": "The development of artificial intelligence has transformed modern society in ways that few could have predicted. From voice assistants to self-driving cars, the applications of machine learning continue to expand at a remarkable pace." },
+    { "id": "medium-2", "text": "Photography is the art of capturing light to create lasting memories. A skilled photographer understands how to use aperture, shutter speed, and ISO to produce stunning images in any lighting condition." }
+  ],
+  "hard": [
+    { "id": "hard-1", "text": "Quantum mechanics describes the behavior of matter and energy at the smallest scales, where classical physics breaks down. The uncertainty principle, wave-particle duality, and quantum entanglement challenge our fundamental understanding of reality." },
+    { "id": "hard-2", "text": "Neuroplasticity refers to the brain remarkable ability to reorganize itself by forming new neural connections throughout life. This phenomenon underlies learning, memory consolidation, and recovery from neurological injuries or trauma." }
+  ]
+}
