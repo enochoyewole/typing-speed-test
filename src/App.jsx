@@ -39,7 +39,7 @@ export default function App() {
 
   // Load data
   useEffect(() => {
-    fetch('/data.json')
+    fetch(`${import.meta.env.BASE_URL}data.json`)
       .then(r => r.json())
       .then(d => setPassages(d))
       .catch(() => setPassages(FALLBACK))
