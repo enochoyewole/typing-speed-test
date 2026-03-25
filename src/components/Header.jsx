@@ -1,8 +1,10 @@
+import logoSmall from '../assets/logo-small.svg';
+
 const Header = ({ personalBest }) => (
   <header className="header">
     <div className="logo">
       <div className="logo-icon">
-        <img src={`${import.meta.env.BASE_URL}logo-small.svg`} alt="Typing Speed Test Logo" className="logo-img" />
+        <img src={logoSmall} alt="Typing Speed Test Logo" className="logo-img" />
       </div>
       <div className="logo-text">
         <h1>Typing Speed Test</h1>
