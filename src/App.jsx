@@ -305,11 +305,11 @@ export default function App() {
 
         </div>
         <div className="confetti-container" id="confettiContainer" />
-        <div className="attribution">
+        <footer className="attribution">
           Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noreferrer">Frontend Mentor</a>.
-          Coded by <a href="#">Your Name Here</a>.
+          Coded by <a href="#">Enoch</a>.
+        </footer>
         </div>
-      </div>
     )
   }
 
@@ -348,17 +348,18 @@ export default function App() {
                     key={d}
                     className={`btn-control ${difficulty === d ? 'active' : ''}`}
                     onClick={() => handleDifficulty(d)}
+                    aria-pressed={difficulty === d}
                   >
                     {d.charAt(0).toUpperCase() + d.slice(1)}
                   </button>
-                ))}
+               ))}
               </div>
             </div>
             <div className="control-group">
               <span className="control-label">Mode:</span>
               <div className="btn-group">
-                <button className={`btn-control ${mode === 'timed' ? 'active' : ''}`} onClick={() => handleMode('timed')}>Timed (60s)</button>
-                <button className={`btn-control ${mode === 'passage' ? 'active' : ''}`} onClick={() => handleMode('passage')}>Passage</button>
+                <button className={`btn-control ${mode === 'timed' ? 'active' : ''}`} onClick={() => handleMode('timed')} aria-pressed={mode === 'timed'}>Timed (60s)</button>
+                <button className={`btn-control ${mode === 'passage' ? 'active' : ''}`} onClick={() => handleMode('passage')} aria-pressed={mode === 'passage'}>Passage</button>
               </div>
             </div>
           </div>
@@ -372,8 +373,13 @@ export default function App() {
               ref={displayRef}
               tabIndex={0}
               onKeyDown={handleKeyDown}
+              role="textbox"
+              aria-label={`Typing passage: ${passage}`}
+              aria-multiline="true"
             >
-              {renderPassage()}
+              <span aria-hidden="true">
+                {renderPassage()}
+              </span>
             </div>
             <div className="card-divider" />
             <div className="restart-wrap">
