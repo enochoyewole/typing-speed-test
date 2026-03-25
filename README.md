@@ -41,7 +41,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub Repository](https://github.com/enochoyewole/typing-speed-test)
-- Live Site URL: [Typing Speed Test]typing-speed-test-4qys.vercel.app
+- Live Site URL: [Typing Speed Test](typing-speed-test-4qys.vercel.app)
 
 ## My process
 
