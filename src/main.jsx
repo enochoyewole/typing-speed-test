@@ -2,14 +2,14 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 import './App.css'
-import favicon from './assets/favicon.svg'
+import logoSmall from './assets/logo-small.svg'
 
 const setFavicon = () => {
   const link = document.getElementById('app-favicon') || document.createElement('link')
   link.id = 'app-favicon'
   link.rel = 'icon'
   link.type = 'image/svg+xml'
-  link.href = favicon
+  link.href = logoSmall
   if (!document.getElementById('app-favicon')) {
     document.head.appendChild(link)
   }
